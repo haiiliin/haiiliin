@@ -9,7 +9,7 @@ Do not email me, I maybe slow to respond. Creating issues or discussions instead
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
+1. ❗ Opened issue [#149](https://github.com/LibrePaper/librepaper/issues/149) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
 2. ❌ Labeled PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
 3. ❌ Labeled PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
 4. 💪 Opened PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
