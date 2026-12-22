@@ -9,9 +9,9 @@ Do not email me, I maybe slow to respond. Creating issues or discussions instead
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#149](https://github.com/LibrePaper/librepaper/issues/149#issuecomment-7859521390) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
-2. ❗ Opened issue [#149](https://github.com/LibrePaper/librepaper/issues/149) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
-3. ❌ Labeled PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
+1. ❗ Opened issue [#170](https://github.com/LibrePaper/librepaper/issues/170) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
+2. 🗣 Commented on [#149](https://github.com/LibrePaper/librepaper/issues/149#issuecomment-7859521390) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
+3. ❗ Opened issue [#149](https://github.com/LibrePaper/librepaper/issues/149) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
 4. 💪 Opened PR [#6825](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
 5. ❌ Merged PR [#6803](undefined) in [haiiliin/abqpy](https://github.com/haiiliin/abqpy)
 <!--END_SECTION:activity-->
