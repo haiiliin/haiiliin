@@ -9,9 +9,9 @@ Do not email me, I maybe slow to respond. Creating issues or discussions instead
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
-2. 🗣 Commented on [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571#issuecomment-8019012760) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
-3. ❗ Opened issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
-4.  Labeled issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
-5. ❗ Opened issue [#170](https://github.com/LibrePaper/librepaper/issues/170) in [LibrePaper/librepaper](https://github.com/LibrePaper/librepaper)
+1. 🗣 Commented on [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571#issuecomment-8027782536) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
+2. 🔒 Closed issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
+3. 🗣 Commented on [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571#issuecomment-8019012760) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
+4. ❗ Opened issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
+5.  Labeled issue [#15571](https://github.com/quarto-dev/quarto-cli/issues/15571) in [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli)
 <!--END_SECTION:activity-->
